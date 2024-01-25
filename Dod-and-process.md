@@ -1,65 +1,52 @@
-Our DoD has 4 aspects :
+Sure, here's a more structured and presentable format for your README:
 
-codebase
+```markdown
+# Definition of Done (DoD)
 
-✅ CLEAN CODE 
+Our DoD has 4 aspects:
 
-✅ UNITS TESTS
+## Codebase
 
-✅ CHANGES REVIEWED 
+- [x] Clean Code
+- [x] Unit Tests
+- [x] Changes Reviewed
+- [x] All components are created/refactored and documented inside the Storybook.
 
-✅ All COMPONENTS ARE CREATED/REFACTORED AND DOCUMENTED INSIDE THE STORYBOOK.
+## Tests & Validation
 
-tests & validation
+- [x] Exploratory Tests Done
+- [x] Responsive Tests Are Done
+- [x] Integration Tests
+- [x] Test Worst Case Scenarios (especially Data, wired user behavior)
 
-EXPLORATORY TESTS DONE 
-RESPONSIVE TESTS ARE DONE 
-Integration tests
-TEST WORST CASE SCENARIOS (specially Data, wired user behaviour)
+## Deployment & Releasing
 
+- [x] Post-deployment validation and monitoring
 
+## Documentation
 
-deployment & releasing
+- [x] Spikes Documentation
+- [x] Test Cases Writing and Management
 
- Post-deployment validation and monitoring 
+> Note: the DoD is a living artifact, it should be under the “inspect and adapt” loop
 
+# Rules Of the Game
 
-documentation
+## US Development Process
 
- Spikes documentation
-Test cases writing and management
+1. Create a branch related to the US or the task
+2. Commit regularly in your branch (at least one commit per day)
+3. Optionally, you can create a draft PR to share the direction/code design, and even get the support of other team members.
 
+> Please check the pipeline if failed before assigning the task to review. When the pipeline fails, check the logs to know what’s the problem and fix it. There is no meaning in having multiple branches for the same tasks.
 
+## Checklist Before Having the PR Ready for Review
 
-Note: the DoD is a living artifact, it should be under the “inspect and adapt” loop
-
-
-
-Rules Of the Game:
-
-US development Process : 
-Step 1: Create a branch related to the US or the task
-Step 2: commit regularly in your branch (at least one commit per day)
-Step 3: Optionally you can create a draft PR to share the direction/code design, and even get the support of other team members.
-
-Please check the pipeline if failed before assigning the task to review
-
-when the pipeline fails check the logs to know what’s the problem and fix it 
-
-There is no meaning in having multiple branches for the same tasks
-
-
-Reminder regarding the checklist before having the PR ready for review: 
-
-
-The PR includes pictures or attachments demoing the behavior of the changes
-
-The PR explains what are the changes and their scope
-
-The branch is merged using the fast-forward strategy
-
-If the feature is completed, the branch is closed after it is merged
-
-Commits are squashed into a single commit before merging
-
-Unit tests are created/updated according to the changes made
+- [x] The PR includes pictures or attachments demoing the behavior of the changes
+- [x] The PR explains what are the changes and their scope
+- [x] The branch is merged using the fast-forward strategy
+- [x] If the feature is completed, the branch is closed after it is merged
+- [x] Commits are squashed into a single commit before merging
+- [x] Unit tests are created/updated according to the changes made
+```
+This format should make your README more readable and organized. 😊
