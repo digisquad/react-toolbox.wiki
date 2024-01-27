@@ -49,4 +49,3 @@ Our DoD has 4 aspects:
 - [x] Commits are squashed into a single commit before merging
 - [x] Unit tests are created/updated according to the changes made
 ```
-This format should make your README more readable and organized. 😊
