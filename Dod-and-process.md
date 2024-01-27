@@ -9,6 +9,7 @@ Our DoD has 4 aspects:
 
 - [x] Clean Code
 - [x] Unit Tests
+- [x] User friendly exception handling
 - [x] Changes Reviewed
 - [x] All components are created/refactored and documented inside the Storybook.
 
